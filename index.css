@@ -18,7 +18,7 @@ h1 {
     width: 20%;
     font-size: 35px;
     margin-top: 2rem;
-    background: #215422;
+    background: #032e15;
     box-shadow: 0 0 10px black;
     text-shadow: 0 0 10px black;
     padding: 0.5rem;
@@ -46,6 +46,6 @@ a {
     background: #116045;
 }
 
-#btn1, #btn2, #btn3, #btn4, #btn5, #btn6, #btn7, #btn8, #btn9, #btn10, #btn11, #btn12, #btn13, #btn14, #btn15 {
+#btn1, #btn2, #btn3, #btn4, #btn5, #btn6, #btn7, #btn8, #btn9, #btn10, #btn11, #btn12, #btn13, #btn14, #btn15, #btn16, #btn17 {
     margin-top: 1rem;
 }
